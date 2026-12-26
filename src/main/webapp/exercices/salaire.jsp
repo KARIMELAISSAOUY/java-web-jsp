@@ -1,27 +1,33 @@
 
-<%@ page contentType="text/html; charset=UTF-8" %>
-
+<!DOCTYPE html>
 <html>
 <head>
-    <title>Fiche de salaire</title>
+    <meta charset="UTF-8">
+    <title>Fiche de salaire :</title>
 </head>
 <body>
 
-<%
-    String nom = "Ahmed";
+    <h1>Fiche de salaire :</h1>
 
-    double salaireBase = 5000;
-    double prime = 800;
-    double retenue = 300;
+    <%
+        // Informations de l'employé
+        String nom = "Ahmed";
 
-    double salaireBrut = salaireBase + prime;
+        // Déclaration des salaires
+        double salaireBase = 5000;
+        double prime = 800;
+        double retenue = 300;
 
-    double salaireNet = salaireBrut - retenue;
-%>
+        // Calcul du salaire brut
+        double salaireBrut = salaireBase + prime;
 
-    <h1>Fiche de salaire</h1>
+        // Calcul du salaire net
+        double salaireNet = salaireBrut - retenue;
+    %>
 
-    <p>Nom de l'employé : <%= nom %></p>
+    <h2>Informations de l'employe :</h2>
+
+    <p>Nom : <%= nom %></p>
 
     <p>Salaire de base : <%= salaireBase %> DH</p>
 
@@ -29,9 +35,13 @@
 
     <p>Retenue : <%= retenue %> DH</p>
 
+    <hr>
+
+    <h2>Resultat du calcul :</h2>
+
     <p>Salaire brut : <%= salaireBrut %> DH</p>
 
-    <h2>Salaire net : <%= salaireNet %> DH</h2>
+    <p>Salaire net : <%= salaireNet %> DH</p>
 
 </body>
 </html>

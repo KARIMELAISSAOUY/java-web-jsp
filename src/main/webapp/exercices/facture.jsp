@@ -3,10 +3,12 @@
 
 <html>
 <head>
-    <title>Facture</title>
+    <title>Facture :</title>
 </head>
 <body>
 
+    <h1>Facture :</h1>
+    <hr>
     <h1>Informatique Shop</h1>
 
     <p>Prix unitaire : 150 DH</p>
