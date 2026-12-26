@@ -56,6 +56,7 @@ The environment includes:
 
 Once your Codespace is ready:
 
+
 1. Open the integrated terminal.
 2. Make sure you are in the project directory.
 3. Execute the following command:
